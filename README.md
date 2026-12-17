@@ -88,13 +88,15 @@ This detection maps to **T1110 Brute Force**. The test activity, repeated wrong 
 |---|---|---|
 | 1 | ![Splunk Home Page](screenshots/01-Splunk-Home-Page.PNG)| Splunk home page after installation |
 | 2 | ![Splunk Home Page](screenshots/02-Local-Event-Logs-Setup.PNG)| Local Event Logs configured with Security log selected |
-| 3 | ![Splunk Home Page](screenshots/02-Local-Event-Logs-Setup.PNG) | Windows Security events searchable in Splunk |
-| 4 | ![Splunk Home Page](screenshots/02-Local-Event-Logs-Setup.PNG) | Command Prompt showing the failed login test |
-| 5 | ![Splunk Home Page](screenshots/02-Local-Event-Logs-Setup.PNG) | Event ID 4625 events found in Splunk |
-| 6 | ![Splunk Home Page](screenshots/02-Local-Event-Logs-Setup.PNG) | Final detection query returning the targeted account with a count of 6 |
-| 7 | ![Splunk Home Page](screenshots/02-Local-Event-Logs-Setup.PNG) | Alert configuration including throttle settings |
-| 8 | ![Splunk Home Page](screenshots/02-Local-Event-Logs-Setup.PNG) | Triggered Alerts page showing the alert fired |
- 
+| 3 | ![Splunk Home Page](screenshots/03-Security-Events-In-Search.PNG) | Windows Security events searchable in Splunk |
+| 4 | ![Splunk Home Page](screenshots/04-Command-Prompt-Failed-Attempts.PNG) | Command Prompt showing the failed login test |
+| 5 | ![Splunk Home Page](screenshots/05-4625-Events-In-Splunk.PNG) | Event ID 4625 events found in Splunk |
+| 6a | ![Splunk Home Page](screenshots/06a-Final-Detection-Query-And-Results.PNG) | Final detection query returning the targeted account with a count of 6 |
+| 6b | ![Splunk Home Page](screenshots/06b-Final-Detection-Query-And-Results.PNG) | Final detection query returning the targeted account with a count of 6 |
+| 7 |![Splunk Home Page](screenshots/07-Alert-Configuration.PNG) | Alert configuration including throttle settings |
+| 8 | ![Splunk Home Page](screenshots/08-Triggered-Alerts-Page.PNG) | Triggered Alerts page showing the alert fired |
+
+
 ---
  
 ## Improvement Ideas
