@@ -86,7 +86,7 @@ This detection maps to **T1110 Brute Force**. The test activity, repeated wrong 
  
 | # | Screenshot | Description |
 |---|---|---|
-| 1 | *(paste image)* | Splunk home page after installation |
+| 1 | ![Splunk Home Page](screenshots/01_Splunk_Home_Page.png)| Splunk home page after installation |
 | 2 | *(paste image)* | Local Event Logs configured with Security log selected |
 | 3 | *(paste image)* | Windows Security events searchable in Splunk |
 | 4 | *(paste image)* | Command Prompt showing the failed login test |
